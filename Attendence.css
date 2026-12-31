@@ -1,0 +1,866 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+header {
+    /* background-color: rgb(72, 72, 225); */
+    background-color: rgba(0, 0, 255, 0.582);
+}
+
+.navbar {
+    background-color: rgba(0, 0, 255, 0.582);
+
+}
+
+.navbar ul {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+
+}
+
+.navbar li {
+    height: 80px;
+
+}
+
+.header-content {
+    position: relative;
+    text-align: center;
+}
+
+.header-inner-content {
+    padding-bottom: 90px;
+    padding-top: 80px;
+}
+
+.header-inner-content h1 {
+    color: white;
+    font-size: 35px;
+}
+
+.header-inner-content p {
+    color: white;
+}
+
+.navbar a,
+.logo {
+    height: 100%;
+    padding: 0 20px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    color: white;
+    font-size: 17px;
+    font-weight: 549;
+}
+
+.icon {
+    display: flex;
+    position: absolute;
+    right: 100px;
+    padding-top: 11px;
+  
+}
+
+.nav-togle {
+    position: absolute;
+    top: 30px;
+    right: 20px;
+    display: none;
+}
+
+.nav-togle i {
+    font-size: 20px;
+    color: white;
+}
+
+/* ------------------------------------------------ craete form ---------------------------------------- */
+.student-content {
+    width: 100%;
+    background-color: rgba(0, 0, 255, 0.582);
+    height: 400px;
+
+}
+
+.bottem-content {
+    width: 100%;
+    height: 500px;
+    background-color: rgb(0, 0, 44);
+
+}
+
+.student-content h1 {
+    color: white;
+    font-size: 40px;
+    font-weight: 400;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.student-content p {
+    color: rgb(203, 191, 191);
+    text-align: center;
+
+}
+
+#login {
+    margin-top: 250px;
+}
+
+.inner-form {
+    width: 400px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    padding-top: 30px;
+    border-radius: 3px;
+    box-shadow: 1px 1px 2px rgb(23, 23, 28);
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 60px;
+
+}
+
+.inner-form>h4 {
+    font-weight: 400;
+    color: rgb(96, 96, 187);
+    margin-bottom: 10px;
+
+}
+
+#img-input {
+    padding: 20px;
+    text-align: center;
+}
+
+.inner-form .input {
+    width: 70%;
+    height: 30px;
+    padding: 20px;
+    margin: 15px;
+    outline: none;
+    box-shadow: 1px 1px 2px 1px rgb(180, 180, 189);
+    border: none;
+    background-color: rgba(167, 189, 238, 0.303);
+    color: black;
+}
+
+#class,
+#year {
+    width: 70%;
+    height: 40px;
+    padding: 12px;
+    outline: none;
+    border: none;
+    box-shadow: 1px 1px 2px 1px rgb(214, 214, 223);
+
+}
+
+.inner-form .student-botton {
+    width: 150px;
+    font-size: 11px;
+    height: 35px;
+    color: white;
+    background-color: blue;
+    border: none;
+    margin: 20px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.inner-form .check {
+    width: 20px;
+    background-color: blue;
+}
+
+.inner-form .paracheck {
+    margin-left: 10px;
+    color: gray;
+
+}
+
+.select {
+    width: 35%;
+    height: 40px;
+    padding: 12px;
+    outline: none;
+    border: none;
+    box-shadow: 1px 1px 2px 1px rgb(214, 214, 223);
+}
+
+/* -------------------------------------------------------------- */
+.second-content {
+    width: 100%;
+    background-color: rgb(0, 0, 44);
+    padding-bottom: 50px;
+}
+
+.hero-main {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.writing-hero {
+    color: rgb(223, 215, 215);
+}
+
+.icon {
+    display: flex;
+    position: absolute;
+    right: 100px;
+    top: 30px;
+}
+
+.hero-bootom {
+    color: rgb(205, 200, 200);
+    text-align: center;
+
+}
+
+.hero-third {
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.third-inner {
+    color: rgb(205, 200, 200);
+}
+
+.third-inner .he1 {
+    color: rgb(86, 86, 233);
+}
+
+.third-inner .he2 {
+    color: rgb(108, 192, 114);
+}
+
+.third-inner .he3 {
+    color: rgba(233, 86, 86, 0.879);
+}
+
+.hero-btn {
+    width: 45px;
+    height: 25px;
+    font-size: 13px;
+    margin-top: 30px;
+    background-color: blue;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.hero-bootom h1,
+p {
+    margin-top: 10px;
+}
+
+.third-inner h3 {
+    margin-top: 13px;
+}
+
+.fa-gear {
+    border-radius: 50%;
+    background-color: rgb(96, 96, 173);
+    height: 35px;
+    width: 35px;
+    color: rgb(0, 38, 255);
+    font-size: 15px;
+    text-align: center;
+    padding-top: 10px;
+    margin-top: 13px;
+
+}
+
+.fa-star-of-life {
+    border-radius: 50%;
+    background-color: rgba(141, 234, 141, 0.607);
+    height: 35px;
+    width: 35px;
+    color: rgb(6, 66, 17);
+    font-size: 15px;
+    text-align: center;
+    padding-top: 10px;
+    margin-top: 13px;
+
+}
+
+.fa-shield {
+    border-radius: 50%;
+    background-color: rgba(225, 101, 101, 0.77);
+    height: 35px;
+    width: 35px;
+    color: rgb(189, 0, 0);
+    font-size: 15px;
+    text-align: center;
+    padding-top: 10px;
+    margin-top: 13px;
+}
+
+/* .vishnu {
+    height: 100px;
+} */
+/* --------------------------------------------- fotter ---------------------------------- */
+.footer {
+    display: flex;
+    position: relative;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    background-color: rgb(0, 0, 44);
+
+}
+
+.footer-sec {
+    margin-top: 100px;
+}
+
+.footer-link ul {
+    list-style: none;
+    display: flex;
+    color: rgb(189, 189, 189);
+    flex-wrap: wrap;
+}
+
+.footer-link li {
+    padding-left: 20px;
+    cursor: pointer;
+}
+
+.footer-content p {
+    color: white;
+}
+
+/* --------------------------------- modal css -------------------------------------------- */
+.main-otp {
+    background-color: rgba(0, 0, 255, 0.582);
+    height: 200px;
+}
+
+.form-content {
+    position: absolute;
+    width: 400px;
+    background-color: rgb(221, 221, 221);
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 150px;
+    border-radius: 4px;
+    box-shadow: 1px 1px 3px 1px gray;
+}
+
+.inpu i {
+    position: absolute;
+    top: 113px;
+    left: 40px;
+}
+
+.input-otp input {
+    height: 50px;
+    width: 100%;
+    padding-left: 30px;
+    outline: none;
+    border: none;
+}
+
+.input-otp {
+    margin: 30px;
+
+}
+
+.heading-otp h1 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 25px;
+}
+
+.heading-otp {
+    display: flex;
+    justify-content: space-between;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-top: 30px;
+}
+
+.otp-button {
+    width: 100px;
+    height: 40px;
+    text-align: center;
+    border-radius: 5px;
+    border: none;
+    color: white;
+    background-color: blue;
+    box-shadow: 1px 1px 3px 1px rgb(243, 241, 241);
+    margin-bottom: 40px;
+    cursor: pointer;
+
+}
+
+.p-button {
+    text-align: center;
+}
+
+.cross{
+       cursor: pointer;
+       font-size: 30px;
+   }
+/* ---------------------------------------------- profile image modal------------------------------- */
+
+.profile-look img {
+    border-radius: 50%;
+    position: absolute;
+    top: -40px;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    cursor: pointer;
+
+}
+
+.inner-profile-content {
+    width: 500px;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    padding-top: 30px;
+    border-radius: 3px;
+    box-shadow: 1px 1px 2px rgb(23, 23, 28);
+    position: absolute;
+    left: 0;
+    right: 0;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 60px;
+}
+
+.para-con {
+    position: relative;
+    display: flex;
+    padding-left: 50px;
+    padding-right: 50px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-class,
+.btn-logout {
+    border: none;
+    width: 60px;
+    border-radius: 4px;
+    color: aliceblue;
+    margin-right: 30px;
+    height: 25px;
+    background-color: rgb(0, 255, 247);
+    cursor: pointer;
+}
+
+.btn-logout {
+    background-color: rgb(4, 4, 62);
+    margin-top: 10px;
+}
+.profile-footer {
+    border: 1px solid black;
+    height: 30px;
+    margin-left: 100px;
+    margin-right: 100px;
+    background-color: rgb(0, 255, 157);
+}
+/* -----------------------------------------change profile------------------------------------ */
+.input-change input {
+    width: 100%;
+    height: 40px;
+    margin-top: 10px;
+    box-shadow: 1px 2px 2px 2px rgb(193, 190, 190);
+    border: none;
+    outline: none;
+    padding: 10px;
+    background-color: aliceblue;
+
+  }
+
+  .modal-profile-content {
+    padding: 20px;
+    background-color: white;
+    border: none;
+    text-align: center;
+
+  }
+
+  .input-change .pro-btn {
+    margin-top: 20px;
+
+  }
+  /* -------------------------------change profile image------------------------------------- */
+  .modal{
+    margin-top: 200px;
+  }
+  .input-body input{
+    height: 40px;
+    text-align: center;
+    padding: 6px;
+    width: 80%;
+    
+  }
+  .input-body{
+   box-shadow: 1px 1px 1px 1px rgb(193, 190, 190);
+  }
+  .modal-content{
+    padding: 10px;
+    background-color: white;
+   
+  }
+  /* -------------------------------------logim modal z-index---------------------------------- */
+  .modal-login {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(247, 242, 237, 0.76);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    z-index:1000;
+  }
+  .login-close-botton{
+    width: 50px;
+    height: 30px;
+    background-color: red;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 2px;
+  }
+  .uploadImagemodal{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(247, 242, 237, 0.76);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    z-index:1000;
+  }
+  /* --------------------------------------- table style----------------------------- */
+
+  table {
+    border-collapse: collapse;
+    width: 80%;
+    border: 1px solid rgb(95, 95, 208);
+    color:rgb(221, 226, 230);
+    margin-left: 130px;
+    padding-top: 40px;
+    background-color: rgb(236, 232, 225);
+    box-shadow: 0px 5px 5px gray;
+   
+
+  }
+  
+  th, td {
+    text-align: left;
+    padding: 8px;
+    color: rgb(27, 13, 13);
+  }
+  
+  /* tr:nth-child(even){background-color: #809bdc} */
+  tr:hover {background-color: #a3a5f8d3;}
+  
+  th {
+    background-color: #8a8206;
+    color: rgb(15, 3, 56);
+  }
+ .teable-btn{
+    background-color: rgb(0, 0, 123);
+    width: 70px;
+    height: 40px;
+    border: 1px solid blue;
+    border-radius: 10px;
+    color: white;
+
+ }
+ .teable-btn:hover{
+    background-color: #424037;
+    transition: all 0.5s ease-in-out;
+
+ }
+ .img-table-profile{
+   border-radius: 50%;
+ }
+
+ /* -------------------------------------- confermation--------------------------------- */
+ .modal-content {
+    background-color: #fefefe;
+    margin: 5% auto 15% auto; 
+    border: 1px solid #888;
+    width: 100%; 
+  }
+  .container {
+    padding: 16px;
+    text-align: center;
+  }
+  .cancelbtn, .deletebtn  {
+    background-color: #04AA6D;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0 0px 5px;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    
+  }
+  .cancelbtn {
+    background-color: #ccc;
+    color: black;
+  }
+  .deletebtn {
+    background-color: #f44336;
+  }
+  .moda-con{
+    width: 100%;
+  }
+  .modal {
+    position: fixed; 
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    right: 0;
+    width: 30%;
+    padding-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+  } 
+  
+/* ------------------------------------- edit-------------------------- */
+.deletebtn1 {
+    background-color: #04AA6D;
+    color: white;
+    padding: 8px 14px;
+    margin: 20px 0;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+    height: 40px;
+    background-color: #363ff4;
+    width: 100%;
+    box-shadow: 0px 5px 5px gray;
+  }
+  .modal-8 {
+    position: absolute; 
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    right: 0;
+    width: 30%;
+    padding-top: 50px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .modal-content{
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+    border: none;
+    box-shadow: 0px 5px 5px 0px gray;
+    width: 96%;
+  }
+
+  .input-edit{
+   width: 100%;
+   height: 40px;
+   padding-left: 20px;
+   font-size: 17px;
+   border: none;
+   outline: none;
+   margin-top: 10px;
+   background-color: rgb(239, 241, 243);
+   box-shadow: 0px 5px 5px gray;
+   color: rgb(79, 75, 75);
+  }
+  .c-edit{  
+    position: absolute;
+    right: 15px;
+    top: 10px;
+    font-size: 30px;
+    cursor: pointer;
+   
+  }
+  ::placeholder{
+    color: rgb(21, 19, 19);
+  }
+
+/* ------------------------------------- mark attendence---------------------------------------------- */
+  .attendance-form {
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px;
+    border: 1px solid #ad2424;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form-control {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.error-message {
+  color: red;
+  font-size: 14px;
+  margin-top: 5px;
+}
+.mark-a{
+    background-color: #e19420;
+}
+
+.btn-submit {
+  width: 100%;
+  height: 40px;
+  background-color: #4CAF50;
+  color: #fff;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-submit:hover {
+  background-color: #3e8e41;
+}
+.mark-cross{
+    float: right;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* ------------------------------------- meadia query 600 screen--------------------------- */
+@media only screen and (max-width:600px) {
+    .navbar {
+        width: 100%;
+    }
+
+    .icon a i {
+        display: none;
+    }
+
+    .create-student {
+        width: 100%;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .inner-form {
+        width: 100%;
+    }
+
+    .writing-hero {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .img-hero img {
+        width: 100%;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+}
+
+@media only screen and (max-width:950px) {
+    .nav {
+        display: none;
+    }
+
+    .icon a i {
+        display: none;
+    }
+
+    .img-hero img {
+        padding: 40px;
+        margin-top: 30px;
+    }
+
+    .nav-togle {
+        display: block;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width:400px) {
+    .navbar {
+        width: 100%;
+    }
+
+    .icon a i {
+        display: none;
+    }
+
+    .create-student {
+        width: 100%;
+    }
+
+    .nav {
+        display: none;
+    }
+
+    .inner-form {
+        width: 100%;
+    }
+
+    .writing-hero {
+        width: 100%;
+        padding: 30px;
+    }
+
+    .img-hero img {
+        width: 100%;
+    }
+
+    .main-content {
+        width: 100%;
+    }
+
+    .header-wrapper {
+        width: 30%;
+    }
+}
